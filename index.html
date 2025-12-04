@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wafa Houimli — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="brand">
+      <span class="logo">Wafa HOUIMLI <span class="dot">.</span></span>
+    </div>
+
+    <div class="navlinks">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="actions">
+      <a class="btn-cv" href="assets/cv.pdf" download>Télécharger CV</a>
+      <button id="themeToggle" aria-label="Activer le thème sombre">🌙</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-card">
+      <div class="photo-wrap">
+        <img src="profile.jpg" alt="Photo Wafa Houimli" class="profile-img"/>
+        <div class="photo-glow"></div>
+      </div>
+
+      <div class="hero-text">
+        <h1>Wafa Houimli</h1>
+        <p class="role">Développeuse Fullstack JavaScript — MERN</p>
+        <p class="lead">Je conçois et développe des applications web modernes, performantes et accessibles.</p>
+
+        <div class="hero-ctas">
+          <a class="primary" href="#projects">Voir mes projets</a>
+          <a class="secondary" href="https://github.com/wafahwimli" target="_blank">Mon GitHub</a>
+          <a class="secondary" href="https://www.linkedin.com/in/wafa-houimli-b7ab05154" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>À propos</h2>
+    <p>Développeuse Fullstack passionnée, spécialisée dans la stack MERN. J'aime transformer des idées en produits digitaux utiles et performants.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Compétences techniques</h2>
+    <div class="skills-grid">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript (ES6+)</span>
+      <span>React.js</span>
+      <span>PHP</span>
+      <span>Node.js</span>
+      <span>Express.js</span>
+      <span>MongoDB</span>
+      <span>Git & GitHub</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projets professionnels</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Application MERN — Gestion utilisateurs</h3>
+        <p>CRUD complet, authentification JWT, API REST et déploiement.</p>
+        <a href="https://github.com/wafahwimli" class="project-link" target="_blank">Voir sur GitHub</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h2>Expérience & Formation</h2>
+    <div class="timeline">
+      <div class="timeline-date">Aout 2025 – Aujourd'hui</div>
+
+      <div class="timeline-item">
+        <div class="dot"></div>
+        <div class="content">
+          <h3>Full-Stack JavaScript Developer – GOMYCODE</h3>
+          <p>
+      Formation intensive en développement web moderne avec réalisation de projets complets en MERN Stack.
+    </p>
+     <ul>
+      <li>Développement d’applications Full-Stack avec React, Node.js, Express et MongoDB.</li>
+      <li>Création d’API REST sécurisées avec routes, middleware et modèles Mongoose.</li>
+      <li>Gestion d’état React (useState, useEffect, Router), UI responsive et moderne.</li>
+      <li>Mise en place d’authentification et sécurisation JWT.</li>
+      <li>Déploiement sur Render, Netlify et GitHub Pages.</li>
+      <li>Utilisation avancée de Git/GitHub (branches, PR, merge, conflits).</li>
+      <li>Travail en mode Agile et réalisation de projets collaboratifs.</li>
+    </ul>
+        
+        </div>
+      </div>
+            <div class="timeline-item">
+        <div class="timeline-date">2014 – 2025</div>
+        <div class="timeline-content">
+          <h3>Assistance Technique Fibre Optique – Teleperformance</h3>
+          <p>
+            Support technique pour clients Fibre : diagnostic réseau, configuration ONT/modem,
+            assistance à distance et résolution des pannes.
+          </p>
+          <p><strong>Tech & Outils :</strong> Outils de supervision réseau, CRM, PPPoE, VLAN, DHCP,
+            ONT, routeurs, tests Ping/Traceroute.</p>
+        </div>
+      </div>
+
+   
+  </section>
+
+  <!-- CV -->
+  <section id="cv" class="section">
+    <h2>Mon CV</h2>
+    <p>Téléchargez mon CV au format PDF :</p>
+    <a class="cv-download" href="assets/cv.pdf" download>Télécharger le CV</a>
+    <p class="links">GitHub — <a href="https://github.com/wafahwimli" target="_blank">github.com/wafahwimli</a></p>
+    <p class="links">LinkedIn — <a href="https://www.linkedin.com/in/wafa-houimli-b7ab05154" target="_blank">linkedin.com/in/wafa-houimli-b7ab05154</a></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Disponible pour missions et opportunités.</p>
+    <div class="contact-info">
+      <p>📧 <a href="mailto:wafa.houimli@gmail.com">wafaahouimlii@gmail.com</a></p>
+      <p>📞 +216 56635621</p>
+    </div>
+    <button class="contact-btn" onclick="window.location.href='mailto:wafa.houimli@gmail.com'">Me contacter</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Wafa Houimli — Tous droits réservés.</p>
+    <div class="footer-links">
+      <a href="https://github.com/wafahwimli" target="_blank">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/wafa-houimli-b7ab05154" target="_blank">LinkedIn</a>
+    </div>
+    <p class="credit">Créé avec ❤️ en HTML • CSS • JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
